@@ -59,12 +59,12 @@
     "@vtx-track/protocol": "workspace:*"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "@types/vscode": "^1.144.0",
-    "@vscode/vsce": "^4.1.0",
+    "@types/node": "^26.6.11",
+    "@types/vscode": "^1.146.0",
+    "@vscode/vsce": "^4.1.1",
     "tsup": "^9.0.0",
     "typescript": "^6.0.3",
-    "vitest": "^5.0.5"
+    "vitest": "^5.1.2"
   },
   "packageManager": "pnpm@10.6.5"
 }
