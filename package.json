@@ -24,12 +24,12 @@
     "clean": "pnpm -r exec rimraf dist coverage"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
-    "rimraf": "^6.1.4",
+    "@types/node": "^26.6.12",
+    "rimraf": "^6.1.7",
     "tsup": "^9.0.0",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.17",
     "typescript": "^6.0.3",
-    "vite": "^8.4.0",
+    "vite": "^8.4.6",
     "vitest": "^5.1.2"
   },
   "pnpm": {
